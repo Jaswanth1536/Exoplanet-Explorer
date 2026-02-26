@@ -399,3 +399,66 @@ p {
   color: white;
 }
 
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-btn {
+  padding: 8px 18px;
+  border-radius: 20px;
+  text-decoration: none;
+  color: white;
+  background: rgba(255,255,255,0.1);
+  transition: 0.3s;
+}
+
+.nav-btn:hover {
+  background: #00eaff;
+  color: black;
+}
+.logout-btn {
+  background: #ff4d4d;
+  border: none;
+  cursor: pointer;
+} 
+
+.nasa-section {
+  margin: 120px auto;
+  padding: 40px;
+  max-width: 1000px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 25px;
+  border: 1px solid rgba(255,255,255,0.1);
+  backdrop-filter: blur(15px);
+  text-align: center;
+}
+
+.nasa-section h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #00eaff;
+  text-shadow: 0 0 15px rgba(0,234,255,0.4);
+}
+
+.nasa-section img {
+  margin: 30px 0;
+  width: 100%;
+  border-radius: 20px;
+  transition: 0.4s ease;
+}
+
+.nasa-section img:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 40px rgba(0,234,255,0.3);
+}
